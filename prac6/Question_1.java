@@ -1,4 +1,16 @@
-
+/*
+Write a selenium script for following scenario on http://only-testing
+blog.blogspot.com/2013/09/test.html 
+a. Check whether firstname and lastname textboxes are enabled or not. Enter data only if 
+they are enabled. 
+b. Delete the data entered in first name textbox and enter another name. 
+c. Select “I have a bike” and “I have a car” checkboxes 
+d. Select gender  
+e. Is car drop down list multi-select. Display message accordingly. And select “Opel” Car 
+Model. 
+f. Is countries list multi select. Display message accordingly. Select two or three countries 
+and display all selected options. 
+*/
 import java.util.List;
 
 import org.openqa.selenium.By;
@@ -133,3 +145,4 @@ public class Question_1 {
         driver.quit();
     }
 }
+
