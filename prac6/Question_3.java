@@ -1,4 +1,8 @@
-
+/*
+Write a selenium script to Browse to https://in.ebay.com/ website. Enter a product in the 
+search box on the homepage (say Apple Watches). From categories dropdown, select category 
+of your product (say Electronics). Click the Search button. Print the result of the product
+*/
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -36,3 +40,4 @@ public class Question_3 {
         
     }
 }
+
