@@ -1,4 +1,8 @@
-
+/*
+Write a selenium script to handle radio and checkboxes on following webpage 
+http://demo.guru99.com/test/radio.html. Print the status of radio buttons i.e whether the 
+radio button is selected or not.  
+*/
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -49,3 +53,4 @@ public class Question_2 {
 	}
 
 }
+
